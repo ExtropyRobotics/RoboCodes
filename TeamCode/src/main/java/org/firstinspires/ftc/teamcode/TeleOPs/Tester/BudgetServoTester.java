@@ -20,11 +20,11 @@ public class BudgetServoTester extends LinearOpMode {
         waitForStart();
 
         while(opModeIsActive()){
-            if(gamepad2.dpad_up) servoPoz += 0.0001;
-            if(gamepad2.dpad_down) servoPoz -= 0.0001;
+            if(gamepad1.dpad_up) servoPoz += 0.0001;
+            if(gamepad1.dpad_down) servoPoz -= 0.0001;
 
-            if(gamepad2.y) servoPoz = 1;
-            if(gamepad2.a) servoPoz = 0.55;
+            if(gamepad1.y) servoPoz = 1;
+            if(gamepad1.a) servoPoz = 0.55;
 
             servo.setPosition(servoPoz);
 

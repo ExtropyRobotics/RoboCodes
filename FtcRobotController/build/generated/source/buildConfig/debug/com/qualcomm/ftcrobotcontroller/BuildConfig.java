@@ -8,5 +8,5 @@ public final class BuildConfig {
   public static final String LIBRARY_PACKAGE_NAME = "com.qualcomm.ftcrobotcontroller";
   public static final String BUILD_TYPE = "debug";
   // Field from default config.
-  public static final String APP_BUILD_TIME = "2026-09-26T17:21:08.277+0300";
+  public static final String APP_BUILD_TIME = "2026-12-14T16:33:02.189+0200";
 }

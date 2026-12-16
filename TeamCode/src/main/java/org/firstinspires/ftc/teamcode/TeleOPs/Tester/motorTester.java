@@ -1,7 +1,5 @@
 package org.firstinspires.ftc.teamcode.TeleOPs.Tester;
 
-import static java.lang.Math.signum;
-
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
@@ -28,10 +26,10 @@ public class motorTester extends LinearOpMode {
 
             if(gamepad1.a){
                 if(!reverseToggle){
-                    power = -signum(power)*power;
+                    power = power * (-1);
                     reverseToggle = true;
                 }
-            } else reverseToggle = false;
+            }else reverseToggle = false;
 
             if(gamepad1.dpad_up){
                 if(!powerUp){
@@ -42,7 +40,7 @@ public class motorTester extends LinearOpMode {
 
             if(gamepad1.dpad_down){
                 if(!powerDown){
-                    power += 0.1;
+                    power -= 0.1;
                     powerDown = true;
                 }
             } else powerDown = false;
